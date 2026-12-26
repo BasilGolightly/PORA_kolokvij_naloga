@@ -5,13 +5,15 @@
 Zaradi potrebe po shranjevanju nastavitev hitro naletimo na `SharedPreferences` na Androidu. 
 Ta je zelo uporaben za shranjevanje manjših količin podatkov v obliki ključ-vrednost (*key-value*), vendar ima tudi nekatere pomanjkljivosti.
 
+Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) 
+
 Knjižnica **KsPrefs (Kotlin Shared Preferences)** odpravi nekatere od teh pomanjkljivosti in olajša delo s `SharedPreferences`. Poleg enostavnejšega API-ja ponuja tudi različne možnosti šifriranja shranjenih podatkov.
 
 ## Način delovanja
 
 <img src='pictures/shema_delovanja.png' width='500' alt='Shema delovanja'/>
 
-Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) 
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Prednosti
 
@@ -64,7 +66,7 @@ Stars predstavljajo število uporabnikov, ki so projekt označili z zvezdico, fo
 
 Ti podatki kažejo, da gre za manjši odprtokodni projekt, ki pa ima določeno skupnost uporabnikov.
 
-Vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Vzdrževanje
 
@@ -79,7 +81,7 @@ Projekt je napisan v programskem jeziku Kotlin in je javno dostopen na GitHubu.
 
 Projekt ima odprto kodo in javno dostopno dokumentacijo, vendar je njegova aktivnost v zadnjih letih omejena. To je treba upoštevati pri uporabi v večjih ali dolgoročnih projektih.
 
-Vir: [KsPrefs – GitHub](https://github.com/cioccarellia/ksprefs).
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Časovna in prostorska zahtevnost
 

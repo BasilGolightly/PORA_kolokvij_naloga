@@ -143,5 +143,5 @@ KsPrefs uporabljam pri aplikaciji FlatOut za shranjevanje nastavitev:
 - Pošiljanje obvestil,
 - ... 
 
-<img src='pictures/settings_light.png' width='100' alt='FlatOut Nastavitve (svetla tema)'/> <img src='pictures/settings_dark.png' width='100' alt='FlatOut Nastavitve (temna tema)'/>
+<img src='pictures/settings_light.png' width='200' alt='FlatOut Nastavitve (svetla tema)'/> <img src='pictures/settings_dark.png' width='200' alt='FlatOut Nastavitve (temna tema)'/>
 

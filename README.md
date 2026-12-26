@@ -1,11 +1,17 @@
 # Predstavitev KsPrefs
 
+<img src='pictures/ksprefs_logo.png' width='50' alt='KsPrefs Logo'/>
+
 Zaradi potrebe po shranjevanju nastavitev hitro naletimo na `SharedPreferences` na Androidu. 
 Ta je zelo uporaben za shranjevanje manjših količin podatkov v obliki ključ-vrednost (*key-value*), vendar ima tudi nekatere pomanjkljivosti.
 
 Knjižnica **KsPrefs (Kotlin Shared Preferences)** odpravi nekatere od teh pomanjkljivosti in olajša delo s `SharedPreferences`. Poleg enostavnejšega API-ja ponuja tudi različne možnosti šifriranja shranjenih podatkov.
 
-Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) <img src='pictures/ksprefs_logo.png' width='50' />
+## Način delovanja
+
+<img src='pictures/shema_delovanja.png' width='500' alt='Shema delovanja'/>
+
+Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) 
 
 ## Prednosti
 

@@ -1,11 +1,19 @@
 # Predstavitev KsPrefs
 
+<img src='pictures/ksprefs_logo.png' width='50' alt='KsPrefs Logo'/>
+
 Zaradi potrebe po shranjevanju nastavitev hitro naletimo na `SharedPreferences` na Androidu. 
 Ta je zelo uporaben za shranjevanje manjših količin podatkov v obliki ključ-vrednost (*key-value*), vendar ima tudi nekatere pomanjkljivosti.
 
+Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) 
+
 Knjižnica **KsPrefs (Kotlin Shared Preferences)** odpravi nekatere od teh pomanjkljivosti in olajša delo s `SharedPreferences`. Poleg enostavnejšega API-ja ponuja tudi različne možnosti šifriranja shranjenih podatkov.
 
-Povezava do KsPrefs repozitorija: [GitHub – cioccarellia/ksprefs](https://github.com/cioccarellia/ksprefs) <img src='pictures/ksprefs_logo.png' width='50' />
+## Način delovanja
+
+<img src='pictures/shema_delovanja.png' width='500' alt='Shema delovanja'/>
+
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Prednosti
 
@@ -50,15 +58,15 @@ Natančnega števila uporabnikov knjižnice ni mogoče določiti, saj GitHub ne 
 
 Kot približen pokazatelj priljubljenosti lahko uporabimo statistiko GitHub repozitorija:
 
-- Stars: približno 226.
-- Forks: 18.
-- Watchers: približno 10.
+- Stars: **226**
+- Forks: **18**
+- Watchers: **10**
 
 Stars predstavljajo število uporabnikov, ki so projekt označili z zvezdico, forks pa število kopij repozitorija.
 
 Ti podatki kažejo, da gre za manjši odprtokodni projekt, ki pa ima določeno skupnost uporabnikov.
 
-Vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Vzdrževanje
 
@@ -66,14 +74,14 @@ Glavni razvijalec in vzdrževalec knjižnice je Andrea Cioccarelli (`cioccarelli
 
 Projekt je napisan v programskem jeziku Kotlin in je javno dostopen na GitHubu.
 
-- Število glavnih vzdrževalcev: 1.
-- Zadnja izdana različica: 2.4.1.
-- Datum zadnje izdaje: 28. 2. 2024.
+- Število glavnih vzdrževalcev: 1
+- Zadnja izdana različica: 2.4.1
+- Datum zadnje izdaje: 28. 2. 2024
 - Zadnji zabeleženi push v repozitorij: 28. 2. 2024.
 
 Projekt ima odprto kodo in javno dostopno dokumentacijo, vendar je njegova aktivnost v zadnjih letih omejena. To je treba upoštevati pri uporabi v večjih ali dolgoročnih projektih.
 
-Vir: [KsPrefs – GitHub](https://github.com/cioccarellia/ksprefs).
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 ## Časovna in prostorska zahtevnost
 
@@ -85,7 +93,8 @@ Vir: [KsPrefs – GitHub](https://github.com/cioccarellia/ksprefs).
 - Šifriranje in dešifriranje: časovna zahtevnost je odvisna od velikosti podatkov in uporabljenega algoritma.
 - Uporaba `queue()` in `save()`: omogoča združevanje več sprememb in zmanjšanje števila zapisov v datoteko.
 
-Pri obdelavi podatkov velikosti n je samo šifriranje z običajnimi simetričnimi algoritmi, kot je AES, linearno glede na velikost podatkov O(n). Celotne časovne zahtevnosti posameznih operacij pa ni mogoče natančno določiti brez meritev.
+Pri obdelavi podatkov velikosti n je samo šifriranje z običajnimi simetričnimi algoritmi, kot je AES, linearno glede na velikost podatkov O(n). 
+Celotne časovne zahtevnosti posameznih operacij pa ni mogoče natančno določiti brez meritev.
 
 **Prostorska zahtevnost:**
 - Podatki se hranijo v pomnilniku in v trajni XML datoteki.
@@ -94,6 +103,8 @@ Pri obdelavi podatkov velikosti n je samo šifriranje z običajnimi simetričnim
 - Pri uporabi `queue()` se do shranjevanja spremembe zadržujejo tudi v pomnilniku.
 
 Knjižnica je namenjena predvsem shranjevanju manjših količin podatkov, kot so nastavitve in uporabniške preference, zato ni primerna kot nadomestilo za podatkovno bazo.
+
+*vir: [KsPrefs GitHub](https://github.com/cioccarellia/ksprefs).*
 
 # Scenariji uporabe (5–10)
 
@@ -107,9 +118,15 @@ Knjižnica je namenjena predvsem shranjevanju manjših količin podatkov, kot so
 8. **Shranjevanje konfiguracije:** Shranjevanje nastavitev povezave s strežnikom in drugih konfiguracijskih podatkov.
 9. **Shranjevanje manjših podatkovnih objektov:** Shranjevanje objektov, ki jih aplikacija potrebuje za svoje delovanje.
 
+Natančne vrste izjem so odvisne od implementacije posameznih operacij in jih je treba preveriti oziroma demonstrirati v aplikaciji.
+
+# Demo aplikacija
+
+*Ta razdelek bo dopolnjen po implementaciji demonstracijske aplikacije.*
+
 ## Primeri izjem
 
-Pri uporabi knjižnice lahko pride do različnih napak, predvsem zaradi nepravilne konfiguracije, dostopa do podatkov ali šifriranja.
+Pri uporabi knjižnice lahko pride do različnih napak, predvsem zaradi nepravilne konfiguracije, dostopa do podatkov ali (de)šifriranja.
 
 Primeri:
 - **Manjkajoč ključ:** Pri uporabi `pull()` brez privzete vrednosti lahko pride do situacije, ko zahtevani ključ ne obstaja.
@@ -118,9 +135,13 @@ Primeri:
 - **Neveljaven ključ preference:** Če je nastavljena omejitev `keyRegex`, lahko ključ, ki ne ustreza izrazu, povzroči napako.
 - **Napaka pri shranjevanju:** Pri zapisu podatkov lahko pride do težav z dostopom do datoteke ali shrambo.
 
-Natančne vrste izjem so odvisne od implementacije posameznih operacij in jih je treba preveriti oziroma demonstrirati v aplikaciji.
+# Uporaba v lastnem projektu
 
-# Demo aplikacija
+KsPrefs uporabljam pri aplikaciji FlatOut za shranjevanje nastavitev:
+- Tema oz. svetlobni način aplikacije (svetla / temna),
+- Jezik,
+- Pošiljanje obvestil,
+- ... 
 
-*Ta razdelek bo dopolnjen po implementaciji demonstracijske aplikacije.*
+<img src='pictures/settings_light.png' width='100' alt='FlatOut Nastavitve (svetla tema)'/> <img src='pictures/settings_dark.png' width='100' alt='FlatOut Nastavitve (temna tema)'/>
 

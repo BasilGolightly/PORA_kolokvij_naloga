@@ -143,5 +143,11 @@ KsPrefs uporabljam pri aplikaciji FlatOut za shranjevanje nastavitev:
 - Pošiljanje obvestil,
 - ... 
 
-<img src='pictures/settings_light.png' width='100' alt='FlatOut Nastavitve (svetla tema)'/> <img src='pictures/settings_dark.png' width='100' alt='FlatOut Nastavitve (temna tema)'/>
+| Svetla tema :sun_with_face: | Temna tema :last_quarter_moon: |
+| :-------------------------: | :----------------------------: |
+| <img src='pictures/settings_light.png' width='200' alt='FlatOut Nastavitve (svetla tema)'/> | <img src='pictures/settings_dark.png' width='200' alt='FlatOut Nastavitve (temna tema)'/> |
+
+| Slovenščina :slovenia: | Angleščina :uk: | 
+| :--------------------: | :-------------: |
+| <img src='pictures/settings_slo.png' width='200' alt='FlatOut Nastavitve - slovenščina'/> | <img src='pictures/settings_eng.png' width='200' alt='FlatOut Nastavitve - angleščina'/> | 
 

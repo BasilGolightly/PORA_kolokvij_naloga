@@ -8,6 +8,10 @@ android {
         version = release(37)
     }
 
+    buildFeatures {
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "um.feri.student.mark.pora_kolokvij_naloga"
         minSdk = 24
@@ -42,4 +46,5 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
     implementation("org.maplibre.gl:android-sdk:13.8.0")
+    implementation("com.github.cioccarellia:ksprefs:2.4.1")
 }

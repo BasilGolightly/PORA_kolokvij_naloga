@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">pora_kolokvij_naloga</string>
+    <string name="app_name">PORA kolokvij naloga - KSPrefs</string>
+    <string name="ksprefs_logo">KsPrefs logo</string>
+    <string name="without_crypto">Brez šifriranja</string>
+    <string name="with_crypto">S šifriranjem</string>
+    <string name="queue">Z uporabo queue()</string>
 </resources>

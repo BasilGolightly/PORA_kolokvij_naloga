@@ -3,5 +3,12 @@
     <string name="ksprefs_logo">KsPrefs logo</string>
     <string name="without_crypto">Brez šifriranja</string>
     <string name="with_crypto">S šifriranjem</string>
-    <string name="queue">Z uporabo queue()</string>
+    <string name="queue">queue()</string>
+    <string name="queue_save">save()</string>
+    <string name="keys">Ključi</string>
+    <string name="values">Vrednosti</string>
+    <string name="key">Key %1$s</string>
+    <string name="non_crypto_key">%1$s (non-crypto)</string>
+    <string name="crypto_key">%1$s (crypto)</string>
+    <string name="queue_key">%1$s (queue - Base64)</string>
 </resources>

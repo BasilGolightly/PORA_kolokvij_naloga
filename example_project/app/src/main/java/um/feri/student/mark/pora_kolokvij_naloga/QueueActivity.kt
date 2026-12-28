@@ -49,6 +49,7 @@ class QueueActivity : AppCompatActivity() {
 
         binding.queueButton.setOnClickListener { saveValues() }
         binding.queueSaveButton.setOnClickListener { saveQueue() }
+        binding.backButtonQueue.setOnClickListener { finish() }
     }
 
     private fun showValues() {

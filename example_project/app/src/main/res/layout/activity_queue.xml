@@ -24,7 +24,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="24dp"
-        android:text="@string/app_name"
+        android:text="@string/queue"
         android:textSize="20sp"
         android:textStyle="bold"
         app:layout_constraintStart_toEndOf="@+id/logo_main"
@@ -127,10 +127,10 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:text="@string/queue"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toStartOf="@+id/queue_save_button" />
+        android:text="@string/put_in_queue"
+        app:layout_constraintBottom_toTopOf="@+id/back_button_queue"
+        app:layout_constraintEnd_toStartOf="@+id/queue_save_button"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <Button
         android:id="@+id/queue_save_button"
@@ -138,8 +138,18 @@
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
         android:text="@string/queue_save"
+        app:layout_constraintBottom_toTopOf="@+id/back_button_queue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/queue_button" />
+
+    <Button
+        android:id="@+id/back_button_queue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/back"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/queue_button"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

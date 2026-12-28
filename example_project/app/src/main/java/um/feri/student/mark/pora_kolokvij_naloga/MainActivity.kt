@@ -27,11 +27,14 @@ class MainActivity : AppCompatActivity() {
 
         app = application as AppManager
 
+        /*
         setupStandard()
         setupCrypto()
         setupQueue()
+         */
     }
 
+    /*
     fun saveStandard(){
         app.saveStandard(PREFS_USERNAME, binding.usernameValue.text.toString())
         app.saveStandard(PREFS_PASSWORD, binding.passwordValue.text.toString())
@@ -126,4 +129,6 @@ class MainActivity : AppCompatActivity() {
         binding.queueButton.setOnClickListener { putInQueue() }
         binding.queueSaveButton.setOnClickListener { saveQueue() }
     }
+
+    */
 }

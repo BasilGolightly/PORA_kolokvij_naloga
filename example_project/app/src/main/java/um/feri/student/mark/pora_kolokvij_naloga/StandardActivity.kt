@@ -43,6 +43,7 @@ class StandardActivity : AppCompatActivity() {
         showValues()
 
         binding.nonCryptoButton.setOnClickListener { saveValues() }
+        binding.backButtonStandard.setOnClickListener { finish() }
     }
 
     private fun showValues() {

@@ -8,6 +8,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import um.feri.student.mark.pora_kolokvij_naloga.databinding.ActivityMainBinding
 import um.feri.student.mark.pora_kolokvij_naloga.databinding.ActivityMenuBinding
+import kotlin.system.exitProcess
 
 class MenuActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMenuBinding
@@ -26,5 +27,9 @@ class MenuActivity : AppCompatActivity() {
         binding.openStandard.setOnClickListener { startActivity(Intent(this, StandardActivity::class.java)) }
         binding.openCrypto.setOnClickListener { startActivity(Intent(this, CryptoActivity::class.java)) }
         binding.openQueue.setOnClickListener { startActivity(Intent(this, QueueActivity::class.java)) }
+        binding.exitButton.setOnClickListener {
+            finishAffinity()
+            exitProcess(0)
+        }
     }
 }

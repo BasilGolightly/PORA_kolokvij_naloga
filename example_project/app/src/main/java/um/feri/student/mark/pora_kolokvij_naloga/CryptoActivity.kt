@@ -43,6 +43,7 @@ class CryptoActivity : AppCompatActivity() {
         showValues()
 
         binding.cryptoButton.setOnClickListener { saveValues() }
+        binding.backButtonCrypto.setOnClickListener { finish() }
     }
 
     private fun showValues() {

@@ -60,6 +60,10 @@ class CryptoActivity : AppCompatActivity() {
         put(PREFS_USERNAME, binding.usernameValueCrypto.text.toString())
         put(PREFS_PASSWORD, binding.passwordValueCrypto.text.toString())
         put(PREFS_APP_NAME, binding.appValueCrypto.text.toString())
-        Toast.makeText(this, "Vrednosti shranjene!", Toast.LENGTH_SHORT).show()
+        Toast.makeText(
+            this,
+            "Šifrirane vrednosti shranjene!",
+            Toast.LENGTH_SHORT
+        ).show()
     }
 }

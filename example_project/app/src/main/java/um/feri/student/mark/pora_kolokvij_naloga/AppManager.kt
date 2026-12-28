@@ -18,6 +18,7 @@ import java.util.UUID
 // --- shared preferences ---
 // path: /data/data/[package.name]/shared_prefs/[FILE_NAME].xml
 const val PREFS_FILE_NAME: String = "normal_data"
+const val PREFS_BASE64_FILE_NAME: String = "base64_data"
 const val PREFS_CRYPTO_FILE_NAME: String = "crypto_data"
 const val PREFS_CRYPTO_ALIAS: String = "pora_kn_alias"
 const val PREFS_QUEUE_FILE_NAME: String = "queue_data"

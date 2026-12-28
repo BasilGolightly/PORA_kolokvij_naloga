@@ -10,9 +10,12 @@
     <string name="values">Vrednosti</string>
     <string name="key">Key %1$s</string>
     <string name="non_crypto_key">%1$s (non-crypto)</string>
+    <string name="base64_key">%1$s (Base64)</string>
     <string name="crypto_key">%1$s (crypto)</string>
-    <string name="queue_key">%1$s (queue - Base64)</string>
+    <string name="queue_key">%1$s (queue - plain text)</string>
     <string name="back">Nazaj</string>
     <string name="save">Shrani</string>
     <string name="exit">Izhod</string>
+    <string name="keystore">Android Keystore</string>
+    <string name="base64">Base64</string>
 </resources>

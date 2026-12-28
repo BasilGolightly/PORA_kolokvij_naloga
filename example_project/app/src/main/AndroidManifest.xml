@@ -16,6 +16,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
+
             <!--
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -25,33 +26,35 @@
             -->
         </activity>
         <activity
-            android:process=":standard"
             android:name=".StandardActivity"
             android:exported="false"
+            android:process=":standard"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:process=":crypto"
             android:name=".CryptoActivity"
             android:exported="false"
+            android:process=":crypto"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:process=":queue"
             android:name=".QueueActivity"
             android:exported="false"
+            android:process=":queue"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:process=":menu"
             android:name=".MenuActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize"
-
-            >
+            android:process=":menu"
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".Base64Activity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

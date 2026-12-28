@@ -17,10 +17,14 @@ class QueueActivity : AppCompatActivity() {
     private lateinit var binding: ActivityQueueBinding
     private lateinit var prefs: KsPrefs
 
+    /*
     companion object {
-        // čakalna vrsta preživi ponovno ustvarjanje activityja (npr. rotacijo)
         private val pending = mutableMapOf<String, String>()
     }
+    */
+
+    // čakalna vrsta preživi ponovno ustvarjanje activityja (npr. rotacijo)
+    private val pending = mutableMapOf<String, String>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -34,7 +38,7 @@ class QueueActivity : AppCompatActivity() {
         }
 
         prefs = KsPrefs(applicationContext, PREFS_QUEUE_FILE_NAME) {
-            encryptionType = EncryptionType.Base64()
+            encryptionType = EncryptionType.PlainText()
             autoSave = AutoSavePolicy.AUTOMATIC
             commitStrategy = CommitStrategy.COMMIT
             mode = Context.MODE_PRIVATE
